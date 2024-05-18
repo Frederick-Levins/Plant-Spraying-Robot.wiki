@@ -13,7 +13,3 @@ https://github.com/Frederick-Levins/Plant-Spraying-Robot/assets/82481374/4a38723
 
 https://github.com/Frederick-Levins/Plant-Spraying-Robot/assets/82481374/f1eb7322-a4db-404a-8855-90d386afbdce
 
-
-
-https://github.com/Frederick-Levins/Plant-Spraying-Robot/assets/82481374/30c782b5-67c7-4e00-b05b-bb1b3402cc1b
-
