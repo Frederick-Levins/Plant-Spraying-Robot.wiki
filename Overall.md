@@ -1,1 +1,3 @@
-Update
+# In Conclusion
+
+Overall, this was a truly great experience and a strong learning tool. While it proved to have some difficulties at first working to overcome these difficulties allowed myself to further understand my ability and tools to overcome problems. It gave a true engineering experience, and we made do with what we had. I am proud of the project, but do strongly think it could be much better. In the end, this project was top of the class and earned a 95% overall.
